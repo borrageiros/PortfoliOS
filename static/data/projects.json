@@ -1,4 +1,68 @@
 {
+	"professional": {
+		"title": { "es": "Proyectos contratados", "en": "Contracted projects" },
+		"projects": [
+			{
+				"name": "NetexLearnig",
+				"description": {
+					"es": "Varias páginas web, APIs y scripts para una empresa que ofrece servicios privados.",
+					"en": "Several webpages, apis and scripts for a company that provides private services."
+				},
+				"image": "https://ccdn.netexlearning.com/wp-content/uploads/2023/04/netex-learning-logo.svg",
+				"url": "https://www.netexlearning.com/"
+			},
+			{
+				"name": "Sarela Editorial",
+				"description": {
+					"es": "Varias páginas web, APIs y scripts para una empresa que ofrece servicios privados.",
+					"en": "Several webpages, apis and scripts for a company that provides private services."
+				},
+				"image": "https://sarelaeditorial.com/wp-content/uploads/2026/02/favicon.png",
+				"url": "https://sarelaeditorial.com/"
+			},
+			{
+				"name": "Clickity",
+				"description": {
+					"es": "Varias páginas web, APIs y scripts para una empresa que ofrece servicios privados.",
+					"en": "Several webpages, apis and scripts for a company that provides private services."
+				},
+				"image": "https://avatars.githubusercontent.com/u/180670230",
+				"url": "https://amadornes.com/"
+			},
+			{
+				"name": "BretemaCoffee",
+				"description": {
+				  "es": "Tienda online especializada en la venta de té matcha de alta calidad e infusiones naturales.",
+				  "en": "Online store specializing in high-quality matcha tea and natural herbal infusions."
+				},
+				"image": "https://bretemacoffee.es/wp-content/themes/bretema/assets/images/logo.svg",
+				"url": "https://bretemacoffee.es/"
+			}
+		]
+	},
+	"collaborations": {
+		"title": { "es": "Colaboraciones", "en": "Collaborations" },
+		"projects": [
+			{
+				"name": "GuessDle - by breimato",
+				"description": {
+					"es": "GuessDle is a web app to play the classic Wordle, but with a themed twist: 🌊 One Piece, ⚡ Harry Potter, 🧬 Pokémon, 🧠 League of Legends... and many more!",
+					"en": "GuessDle es una aplicación web para jugar al clásico Wordle, pero con un giro temático: 🌊 One Piece, ⚡ Harry Potter, 🧬 Pokémon, 🧠 League of Legends... ¡y muchos más!"
+				},
+				"image": "https://raw.githubusercontent.com/breimato/GuessDle/refs/heads/master/static/img/favicon.png",
+				"url": "https://github.com/breimato/GuessDle"
+			},
+			{
+				"name": "PokeMMO Hub",
+				"description": {
+					"es": "Plataforma web de código abierto todo en uno para PokeMMO con Pokédex, simulador de crianza, rastreador del mercado y probador de cosméticos.",
+					"en": "All-in-one open-source web toolkit for PokeMMO featuring a Pokédex, breeding simulator, market tracker, and cosmetic previewer."
+				},
+				"image": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI3LjQuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxMDgwIDEwODAiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDEwODAgMTA4MDsiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtmaWxsOiMwOUFBMDA7fQoJLnN0MXtmaWxsOiNENjlCMjU7fQoJLnN0MntmaWxsOiNEODJCMkI7fQoJLnN0M3tmaWxsOiNGRkZGRkY7fQoJLnN0NHtmaWxsOiNGRjU1NTU7fQoJLnN0NXtmaWxsOm5vbmU7fQoJLnN0NntvcGFjaXR5OjAuMzU7ZW5hYmxlLWJhY2tncm91bmQ6bmV3ICAgIDt9Cgkuc3Q3e2ZpbGw6IzYwNjA2MDt9Cjwvc3R5bGU+CjxnPgoJPGc+CgkJPHJlY3QgeD0iODExLjE1IiB5PSIyMDguMzgiIGNsYXNzPSJzdDAiIHdpZHRoPSI2OS44IiBoZWlnaHQ9IjEyMy41MiIvPgoJCTxwYXRoIGQ9Ik04OTAuOTUsMzQxLjloLTg5LjhWMTk4LjM4aDg5LjhWMzQxLjl6IE04MjEuMTYsMzIxLjloNDkuOFYyMTguMzhoLTQ5LjhWMzIxLjl6Ii8+Cgk8L2c+Cgk8Zz4KCQk8cmVjdCB4PSI4MTEuMTUiIHk9IjM3My41NSIgY2xhc3M9InN0MSIgd2lkdGg9IjY5LjgiIGhlaWdodD0iMTIzLjUyIi8+CgkJPHBhdGggZD0iTTg5MC45NSw1MDcuMDdoLTg5LjhWMzYzLjU1aDg5LjhWNTA3LjA3eiBNODIxLjE2LDQ4Ny4wN2g0OS44VjM4My41NWgtNDkuOFY0ODcuMDd6Ii8+Cgk8L2c+Cgk8Zz4KCQk8cmVjdCB4PSI4MTEuMTUiIHk9IjUzOC43MyIgY2xhc3M9InN0MiIgd2lkdGg9IjY5LjgiIGhlaWdodD0iMTIzLjUyIi8+CgkJPHBhdGggZD0iTTg5MC45NSw2NzIuMjVoLTg5LjhWNTI4LjczaDg5LjhWNjcyLjI1eiBNODIxLjE2LDY1Mi4yNWg0OS44VjU0OC43M2gtNDkuOFY2NTIuMjV6Ii8+Cgk8L2c+Cgk8Zz4KCQk8Zz4KCQkJPGc+CgkJCQk8cGF0aCBjbGFzcz0ic3QzIiBkPSJNMjIwLjg5LDk4MC4yOGMtMTIuMjQsMC0yMi4yLTkuOTYtMjIuMi0yMi4yVjE4My42NEg3MzQuN2M1MS4xMywwLDkyLjcyLDQxLjYsOTIuNzIsOTIuNzJ2NTc2Ljg2CgkJCQkJYzAsNzAuMDYtNTYuOTksMTI3LjA1LTEyNy4wNSwxMjcuMDVIMjIwLjg5Vjk4MC4yOHoiLz4KCQkJPC9nPgoJCQk8Zz4KCQkJCTxwYXRoIGQ9Ik03MzQuNjgsMTkzLjI4YzQ1Ljg4LDAsODMuMDgsMzcuMiw4My4wOCw4My4wOHY1NzYuODZjMCw2NC44NC01Mi41NywxMTcuNDEtMTE3LjQxLDExNy40MUgyMjAuODkKCQkJCQljLTYuOTQsMC0xMi41Ni01LjYyLTEyLjU2LTEyLjU2di03NjQuOEw3MzQuNjgsMTkzLjI4IE03MzQuNjgsMTc0SDIwOC4zM2gtMTkuMjh2MTkuMjh2NzY0LjhjMCwxNy41NiwxNC4yOCwzMS44NCwzMS44NCwzMS44NAoJCQkJCWg0NzkuNDhjMzYuNTEsMCw3MC44NC0xNC4yMiw5Ni42Ni00MC4wNGMyNS44Mi0yNS44Miw0MC4wNC02MC4xNCw0MC4wNC05Ni42NlYyNzYuMzZDODM3LjA1LDIxOS45Miw3OTEuMTQsMTc0LDczNC42OCwxNzQKCQkJCQlMNzM0LjY4LDE3NHoiLz4KCQkJPC9nPgoJCTwvZz4KCQk8Zz4KCQkJPGc+CgkJCQk8cGF0aCBjbGFzcz0ic3QyIiBkPSJNMTk4LjY5LDg4MC44M3YtNzU5LjNjMC0xMi4wMiw5Ljc4LTIxLjgxLDIxLjgxLTIxLjgxaDUxNC4yYzUxLjEzLDAsOTIuNzIsNDEuNiw5Mi43Miw5Mi43MnY1NjEuMzMKCQkJCQljMCw3MC4wNi01Ni45OSwxMjcuMDUtMTI3LjA1LDEyNy4wNUgxOTguNjlWODgwLjgzeiIvPgoJCQk8L2c+CgkJCTxnPgoJCQkJPHBhdGggZD0iTTczNC42OCwxMDkuMzZjNDUuODgsMCw4My4wOCwzNy4yLDgzLjA4LDgzLjA4djU2MS4zM2MwLDY0Ljg0LTUyLjU3LDExNy40MS0xMTcuNDEsMTE3LjQxSDIwOC4zM1YxMjEuNTMKCQkJCQljMC02LjcyLDUuNDUtMTIuMTcsMTIuMTctMTIuMTdINzM0LjY4TDczNC42OCwxMDkuMzZ6IE03MzQuNjgsOTAuMDhIMjIwLjVjLTE3LjM0LDAtMzEuNDUsMTQuMTEtMzEuNDUsMzEuNDV2NzQ5LjY1djE5LjI4CgkJCQkJaDE5LjI4aDQ5Mi4wM2MzNi41MSwwLDcwLjg0LTE0LjIyLDk2LjY2LTQwLjA0YzI1LjgyLTI1LjgyLDQwLjA0LTYwLjE0LDQwLjA0LTk2LjY2VjE5Mi40NAoJCQkJCUM4MzcuMDUsMTM2LDc5MS4xNCw5MC4wOCw3MzQuNjgsOTAuMDhMNzM0LjY4LDkwLjA4eiIvPgoJCQk8L2c+CgkJCTxnPgoJCQkJPHBhdGggY2xhc3M9InN0NCIgZD0iTTgxNy43NywxOTIuNDR2MTUuOTRjMC0zMy40Mi0zNy4xOS02MC41LTgzLjA4LTYwLjVIMjA4LjMzdi0yNi44NmMwLTYuMzMsNS4wNS0xMS40OSwxMS4zNi0xMS42NUg3MzQuNwoJCQkJCWMwLjcxLDAsMS40NCwwLjAxLDIuMTQsMC4wMkM3ODEuNzMsMTEwLjUzLDgxNy43NywxNDcuMjcsODE3Ljc3LDE5Mi40NHoiLz4KCQkJPC9nPgoJCTwvZz4KCQk8Zz4KCQkJPGc+CgkJCQk8bGluZSBjbGFzcz0ic3Q1IiB4MT0iMjA4LjMzIiB5MT0iOTM0Ljg5IiB4Mj0iMzg3LjE3IiB5Mj0iOTM0Ljg5Ii8+CgkJCTwvZz4KCQkJPGc+CgkJCQk8cmVjdCB4PSIyMDguMzMiIHk9IjkyNS4yNCIgd2lkdGg9IjE3OC44NCIgaGVpZ2h0PSIxOS4yOCIvPgoJCQk8L2c+CgkJPC9nPgoJCTxnIGNsYXNzPSJzdDYiPgoJCQk8cGF0aCBjbGFzcz0ic3Q3IiBkPSJNODA4LjA1LDkwMC4wMmMtMTguMDYsNDEuNTYtNTkuNDgsNzAuNjItMTA3LjY5LDcwLjYySDIwOC4zM3YtMzguNTFoNTI2LjM2CgkJCQlDNzY2LjQ3LDkzMi4xMyw3OTQuMDksOTE5LjEyLDgwOC4wNSw5MDAuMDJ6Ii8+CgkJPC9nPgoJPC9nPgoJPGc+CgkJPGc+CgkJCTxnPgoJCQkJPGc+CgkJCQkJPHBhdGggY2xhc3M9InN0MyIgZD0iTTUxMy4xNSw3MTAuNGMxMTMuNjcsMCwyMDUuODEtOTIuMTQsMjA1LjgxLTIwNS44MUgzMDcuMzRDMzA3LjM0LDYxOC4yNiwzOTkuNDksNzEwLjQsNTEzLjE1LDcxMC40eiIvPgoJCQkJPC9nPgoJCQkJPGc+CgkJCQkJPHBhdGggZD0iTTUxMy4xNSw3MjAuMzNjLTI5LjEyLDAtNTcuMzctNS43MS04My45OC0xNi45NmMtMjUuNjktMTAuODctNDguNzYtMjYuNDItNjguNTctNDYuMjNzLTM1LjM2LTQyLjg4LTQ2LjIzLTY4LjU3CgkJCQkJCWMtMTEuMjUtMjYuNi0xNi45Ni01NC44Ni0xNi45Ni04My45OGMwLTUuNDgsNC40NC05LjkzLDkuOTMtOS45M2g0MTEuNjJjMi42MywwLDUuMTYsMS4wNSw3LjAyLDIuOTEKCQkJCQkJYzEuODYsMS44NiwyLjkxLDQuMzksMi45MSw3LjAyYzAsMjkuMTItNS43MSw1Ny4zNy0xNi45Niw4My45OGMtMTAuODcsMjUuNjktMjYuNDIsNDguNzYtNDYuMjMsNjguNTcKCQkJCQkJcy00Mi44OCwzNS4zNi02OC41Nyw0Ni4yM0M1NzAuNTIsNzE0LjYyLDU0Mi4yNyw3MjAuMzMsNTEzLjE1LDcyMC4zM3ogTTMxNy41Miw1MTQuNTJjNS4xOSwxMDMuNDIsOTAuOTUsMTg1Ljk2LDE5NS42MywxODUuOTYKCQkJCQkJczE5MC40NS04Mi41NCwxOTUuNjMtMTg1Ljk2SDMxNy41MnoiLz4KCQkJCTwvZz4KCQkJPC9nPgoJCQk8Zz4KCQkJCTxnPgoJCQkJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik01MTMuMTUsMjk4Ljc4YzExMy42NywwLDIwNS44MSw5Mi4xNCwyMDUuODEsMjA1LjgxSDMwNy4zNEMzMDcuMzQsMzkwLjkyLDM5OS40OSwyOTguNzgsNTEzLjE1LDI5OC43OHoiCgkJCQkJCS8+CgkJCQk8L2c+CgkJCQk8Zz4KCQkJCQk8cGF0aCBkPSJNNzE4Ljk2LDUxNC41MkgzMDcuMzRjLTUuNDgsMC05LjkzLTQuNDQtOS45My05LjkzYzAtMjkuMTIsNS43MS01Ny4zNywxNi45Ni04My45OAoJCQkJCQljMTAuODctMjUuNjksMjYuNDItNDguNzYsNDYuMjMtNjguNTdzNDIuODgtMzUuMzYsNjguNTctNDYuMjNjMjYuNi0xMS4yNSw1NC44Ni0xNi45Niw4My45OC0xNi45NgoJCQkJCQljMjkuMTIsMCw1Ny4zNyw1LjcxLDgzLjk4LDE2Ljk2YzI1LjY5LDEwLjg3LDQ4Ljc2LDI2LjQyLDY4LjU3LDQ2LjIzczM1LjM2LDQyLjg4LDQ2LjIzLDY4LjU3CgkJCQkJCWMxMS4yNSwyNi42LDE2Ljk2LDU0Ljg2LDE2Ljk2LDgzLjk4YzAsMi42My0xLjA1LDUuMTYtMi45MSw3LjAyQzcyNC4xMSw1MTMuNDcsNzIxLjU5LDUxNC41Miw3MTguOTYsNTE0LjUyeiBNMzE3LjUyLDQ5NC42NgoJCQkJCQloMzkxLjI3Yy01LjE5LTEwMy40Mi05MC45NS0xODUuOTYtMTk1LjYzLTE4NS45NlMzMjIuNywzOTEuMjUsMzE3LjUyLDQ5NC42NnoiLz4KCQkJCTwvZz4KCQkJPC9nPgoJCTwvZz4KCQk8Zz4KCQkJPGc+CgkJCQk8cG9seWdvbiBjbGFzcz0ic3QwIiBwb2ludHM9IjI5Mi4yNCw2NTguNzUgNDg3LjM0LDM5NC42OSA1MjcuODIsNDkyLjA1IDYyMy4yOSwzNzEuMzEgNTkwLjM4LDM0NS4xOSA3MzUuMiwyODcuOTYgCgkJCQkJNzEyLjM0LDQ0MS45OSA2NzcuNjYsNDE0LjQ3IDUwOS4wNCw2MjcuNzEgNDcwLjM3LDUzNC43IDM0OC4xNCw2OTkuOTEgCQkJCSIvPgoJCQk8L2c+CgkJCTxnPgoJCQkJPHBhdGggZD0iTTcyNC41NCwzMDEuMzhsLTE4LjUsMTI0LjY5bC0yOS43OC0yMy42M0w1MTEuMzYsNjEwLjk3bC0zOC44OC05My41MUwzNDYuMzMsNjg3Ljk1bC00Mi4xMS0zMS4wMWwxODEuMDItMjQ1CgkJCQkJbDQwLjI2LDk2Ljg0TDYzNS4zLDM2OS45MmwtMjgtMjIuMjJMNzI0LjU0LDMwMS4zOCBNNzQ1Ljg0LDI3NC41NGwtMjcuNTksMTAuOWwtMTE3LjIzLDQ2LjMybC0yNy41OSwxMC45bDIzLjI0LDE4LjQ0CgkJCQkJbDE0LjYsMTEuNTlMNTMwLjEzLDQ3NS4zbC0yOS4wOC02OS45NGwtMTEuNjEtMjcuOTNsLTE3Ljk4LDI0LjMzbC0xODEuMDIsMjQ1bC0xMC4xOSwxMy44bDEzLjgxLDEwLjE3bDQyLjExLDMxLjAxbDEzLjc2LDEwLjEzCgkJCQkJbDEwLjE2LTEzLjc0bDEwOC4xNy0xNDYuMTlsMjcuMjcsNjUuNmwxMS4xOCwyNi45bDE4LjA3LTIyLjg1TDY3OS4wNiw0MjYuNWwxNi4zNCwxMi45N2wyMy4yNCwxOC40NGw0LjM1LTI5LjM0bDE4LjUtMTI0LjY5CgkJCQkJTDc0NS44NCwyNzQuNTRMNzQ1Ljg0LDI3NC41NHoiLz4KCQkJPC9nPgoJCTwvZz4KCTwvZz4KPC9nPgo8L3N2Zz4K",
+				"url": "https://pokemmohub.com/"
+			}
+		]
+	},
 	"relevant": {
 		"title": { "es": "Proyectos relevantes", "en": "Relevant projects" },
 		"projects": [
@@ -12,13 +76,13 @@
 				"url": "https://github.com/borrageiros/easy-cloudflare-ddns"
 			},
 			{
-				"name": "discord-music-bot-with-web-interface",
+				"name": "cordify",
 				"description": {
-					"es": "Bot de música de Discord con interfaz web en tiempo real usando WebSockets",
-					"en": "Discord Music Bot with Real-Time Web Interface Using WebSockets"
+					"es": "Bot de música de Discord con interfaz web con aspecto Spotify",
+					"en": "A Discord music bot with a Spotify-like web player."
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/discord-music-bot-with-web-interface/main/readme/screenshot.jpg",
-				"url": "https://github.com/borrageiros/discord-music-bot-with-web-interface"
+				"image": "https://raw.githubusercontent.com/borrageiros/cordify/refs/heads/main/static/logo.svg",
+				"url": "https://github.com/borrageiros/cordify"
 			},
 			{
 				"name": "DiscordAudioUI",
@@ -68,10 +132,10 @@
 			{
 				"name": "CloudShot",
 				"description": {
-					"es": "Aplicación de captura de pantalla moderna, potente y liviana para Windows que combina funciones avanzadas como OCR y subida automática mediante SCP.",
-					"en": "A modern, powerful, and lightweight screenshot application for Windows that combines advanced features like OCR and automatic uploading via SCP."
+					"es": "Herramienta de captura de pantalla rápida y ligera para Windows, Linux y macOS: captura, anota, copia o guarda, OCR, fija en pantalla y sube mediante SCP.",
+					"en": "Fast, lightweight screenshot tool for Windows, Linux and macOS: capture, annotate, copy or save, OCR, pin on screen and upload via SCP."
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/CloudShot/refs/heads/main/icon.svg",
+				"image": "https://raw.githubusercontent.com/borrageiros/CloudShot/refs/heads/main/assets/screenshot.png",
 				"url": "https://borrageiros.github.io/CloudShot/"
 			},
 			{
@@ -84,13 +148,13 @@
 				"url": "https://borrageiros.github.io/F4ST/"
 			},
 			{
-				"name": "Windows Terminal Profile Selector",
+				"name": "ShellDeck",
 				"description": {
-					"es": "Aplicación de Windows Forms simple que muestra perfiles disponibles de Windows Terminal y permite lanzarlos con un solo clic.",
-					"en": "A simple Windows Forms application that displays available Windows Terminal profiles and allows you to launch them with a single click."
+					"es": "Lanzador diminuto y portátil para tus perfiles de Windows Terminal. Elige un perfil, pulsa Intro y listo.",
+					"en": "Tiny, portable launcher for your Windows Terminal profiles. Pick a profile, press Enter, done."
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/WTProfile/refs/heads/main/icon.png",
-				"url": "https://github.com/borrageiros/WTProfile"
+				"image": "https://raw.githubusercontent.com/borrageiros/ShellDeck/main/docs/screenshot.png",
+				"url": "https://borrageiros.github.io/ShellDeck/"
 			},
 			{
 				"name": "PortfoliOS",
@@ -100,6 +164,15 @@
 				},
 				"image": "https://raw.githubusercontent.com/borrageiros/PortfoliOS/main/readme/screenshot.png",
 				"url": "https://github.com/borrageiros/PortfoliOS"
+			},
+			{
+				"name": "PrettyIndex",
+				"description": {
+					"es": "Plantilla limpia, moderna y adaptable para embellecer los listados de directorios predeterminados de servidores web (Index of /).",
+					"en": "A clean, modern, and responsive template to beautify default web server directory listings (Index of /)."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/PrettyIndex/refs/heads/main/docs/screenshots/preview-modal.png",
+				"url": "https://github.com/borrageiros/PrettyIndex"
 			},
 			{
 				"name": "ApaxyGallery",
@@ -231,34 +304,6 @@
 				},
 				"image": "https://raw.githubusercontent.com/borrageiros/electron-svelte-express-boilerplate/main/screenshot.jpg",
 				"url": "https://github.com/borrageiros/electron-svelte-express-boilerplate"
-			}
-		]
-	},
-	"collaborations": {
-		"title": { "es": "Colaboraciones", "en": "Collaborations" },
-		"projects": [
-			{
-				"name": "GuessDle - by breimato",
-				"description": {
-					"es": "GuessDle is a web app to play the classic Wordle, but with a themed twist: 🌊 One Piece, ⚡ Harry Potter, 🧬 Pokémon, 🧠 League of Legends... and many more!",
-					"en": "GuessDle es una aplicación web para jugar al clásico Wordle, pero con un giro temático: 🌊 One Piece, ⚡ Harry Potter, 🧬 Pokémon, 🧠 League of Legends... ¡y muchos más!"
-				},
-				"image": "https://raw.githubusercontent.com/breimato/GuessDle/refs/heads/master/static/img/favicon.png",
-				"url": "https://github.com/breimato/GuessDle"
-			}
-		]
-	},
-	"professional": {
-		"title": { "es": "Proyectos contratados", "en": "Contracted projects" },
-		"projects": [
-			{
-				"name": "NetexLearnig",
-				"description": {
-					"es": "Varias páginas web, APIs y scripts para una empresa que ofrece servicios privados.",
-					"en": "Several webpages, apis and scripts for a company that provides private services."
-				},
-				"image": "https://ccdn.netexlearning.com/wp-content/uploads/2023/04/netex-learning-logo.svg",
-				"url": "https://www.netexlearning.com/"
 			}
 		]
 	}
