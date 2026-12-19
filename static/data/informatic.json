@@ -14,30 +14,34 @@
 			"icon": "powershell"
 		},
 		{ "name": "PHP", "level": { "es": "Intermedio", "en": "Intermediate" }, "icon": "php" },
-		{ "name": "Go", "level": { "es": "Básico", "en": "Basic" }, "icon": "go" },
 		{ "name": "C#", "level": { "es": "Básico", "en": "Basic" }, "icon": "csharp" }
 	],
 	"ai": [
 		{ "name": "Cursor", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "cursor" },
 		{ "name": "Claude", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "claude" },
+		{ "name": "Claude Code", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "claude" },
 		{ "name": "Gemini", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "gemini" },
 		{ "name": "Llama", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "llama" },
 		{ "name": "ChatGPT", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "chatgpt" },
 		{
 			"name": "GitHub Copilot",
-			"level": { "es": "Intermedio", "en": "Intermediate" },
+			"level": { "es": "Avanzado", "en": "Advanced" },
 			"icon": "copilot"
 		},
 		{
 			"name": "DeepSeek",
-			"level": { "es": "Intermedio", "en": "Intermediate" },
+			"level": { "es": "Avanzado", "en": "Advanced" },
 			"icon": "deepseek"
 		},
 		{
 			"name": "Perplexity AI",
-			"level": { "es": "Intermedio", "en": "Intermediate" },
+			"level": { "es": "Avanzado", "en": "Advanced" },
 			"icon": "perplexity"
 		}
+,
+		{ "name": "Codex", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "codex" },
+		{ "name": "NotebookLM", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "notebooklm" },
+		{ "name": "Ollama", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "ollama" }
 	],
 	"software": [
 		{ "name": "Git", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "git" },
@@ -49,7 +53,6 @@
 			"level": { "es": "Avanzado", "en": "Advanced" },
 			"icon": "vscode"
 		},
-		{ "name": "Cursor", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "cursor" },
 		{ "name": "JIRA", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "jira" },
 		{ "name": "Postman", "level": { "es": "Avanzado", "en": "Advanced" }, "icon": "postman" },
 		{ "name": "Figma", "level": { "es": "Intermedio", "en": "Intermediate" }, "icon": "figma" },

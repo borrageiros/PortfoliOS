@@ -1,66 +1,17 @@
 {
 	"skills": [
 		{
-			"name": { "es": "Inteligencia Artificial", "en": "Artificial Intelligence" },
-			"items": [
-				"ChatGPT",
-				"Claude",
-				"Gemini",
-				"Llama",
-				"DeepSeek",
-				"Perplexity AI",
-				"Cursor",
-				"GitHub Copilot",
-				"Databricks"
-			]
-		},
-		{
-			"name": { "es": "Aprendizaje continuo", "en": "Continuous Learning" },
+			"name": { "es": "Forma de trabajar", "en": "How I work" },
 			"items": {
-				"es": ["Curiosidad", "Autodidacta", "Pasión tecnológica"],
-				"en": ["Curiosity", "Self-taught", "Tech Enthusiasm"]
-			}
-		},
-		{
-			"name": { "es": "Trabajo en equipo", "en": "Teamwork" },
-			"items": {
-				"es": ["Comunicación", "Colaboración", "Empatía"],
-				"en": ["Communication", "Collaboration", "Empathy"]
-			}
-		},
-		{
-			"name": { "es": "Resolución de problemas", "en": "Problem Solving" },
-			"items": {
-				"es": ["Análisis", "Síntesis", "Evaluación", "Diseño de soluciones"],
-				"en": ["Analysis", "Synthesis", "Evaluation", "Solution Design"]
-			}
-		},
-		{
-			"name": { "es": "Adaptabilidad", "en": "Adaptability" },
-			"items": {
-				"es": ["Flexibilidad", "Resiliencia", "Aprendizaje rápido"],
-				"en": ["Flexibility", "Resilience", "Fast Learning"]
-			}
-		},
-		{
-			"name": { "es": "Pensamiento crítico", "en": "Critical Thinking" },
-			"items": {
-				"es": ["Toma de decisiones", "Razonamiento lógico", "Evaluación de riesgos"],
-				"en": ["Decision Making", "Logical Reasoning", "Risk Assessment"]
-			}
-		},
-		{
-			"name": { "es": "Creatividad", "en": "Creativity" },
-			"items": {
-				"es": ["Generación de ideas", "Innovación", "Solución creativa"],
-				"en": ["Idea Generation", "Innovation", "Creative Problem Solving"]
+				"es": ["Trabajo en equipo", "Comunicación", "Resolución de problemas", "Aprendizaje rápido", "Autonomía"],
+				"en": ["Teamwork", "Communication", "Problem solving", "Fast learning", "Autonomy"]
 			}
 		},
 		{
 			"name": { "es": "Organización", "en": "Organization" },
 			"items": {
-				"es": ["Gestión de tareas", "Priorización", "Documentación"],
-				"en": ["Task Management", "Prioritization", "Documentation"]
+				"es": ["Priorización", "Gestión de tareas", "Documentación"],
+				"en": ["Prioritization", "Task management", "Documentation"]
 			}
 		},
 		{
@@ -70,7 +21,6 @@
 				"Express",
 				"NestJS",
 				"SvelteKit",
-				"Go",
 				"Java",
 				"Python",
 				"Django",
@@ -88,7 +38,6 @@
 				"JavaScript",
 				"TypeScript",
 				"React",
-				"Angular",
 				"Svelte",
 				"Next.js",
 				"Vite",
@@ -108,8 +57,8 @@
 				"GitLab CI",
 				"CI/CD",
 				"AWS",
-				"Azure",
 				"Google Cloud",
+				"Oracle Cloud",
 				"Nginx",
 				"Apache"
 			]

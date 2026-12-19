@@ -1,9 +1,12 @@
 {
 	"professional": {
-		"title": { "es": "Proyectos contratados", "en": "Contracted projects" },
+		"title": {
+			"es": "Proyectos contratados",
+			"en": "Contracted projects"
+		},
 		"projects": [
 			{
-				"name": "NetexLearnig",
+				"name": "NetexLearning",
 				"description": {
 					"es": "Varias páginas web, APIs y scripts para una empresa que ofrece servicios privados.",
 					"en": "Several webpages, apis and scripts for a company that provides private services."
@@ -32,8 +35,8 @@
 			{
 				"name": "BretemaCoffee",
 				"description": {
-				  "es": "Tienda online especializada en la venta de té matcha de alta calidad e infusiones naturales.",
-				  "en": "Online store specializing in high-quality matcha tea and natural herbal infusions."
+					"es": "Tienda online especializada en la venta de té matcha de alta calidad e infusiones naturales.",
+					"en": "Online store specializing in high-quality matcha tea and natural herbal infusions."
 				},
 				"image": "https://bretemacoffee.es/wp-content/themes/bretema/assets/images/logo.svg",
 				"url": "https://bretemacoffee.es/"
@@ -41,7 +44,10 @@
 		]
 	},
 	"collaborations": {
-		"title": { "es": "Colaboraciones", "en": "Collaborations" },
+		"title": {
+			"es": "Colaboraciones",
+			"en": "Collaborations"
+		},
 		"projects": [
 			{
 				"name": "GuessDle - by breimato",
@@ -64,8 +70,20 @@
 		]
 	},
 	"relevant": {
-		"title": { "es": "Proyectos relevantes", "en": "Relevant projects" },
+		"title": {
+			"es": "Proyectos",
+			"en": "Projects"
+		},
 		"projects": [
+			{
+				"name": "cordify",
+				"description": {
+					"es": "Bot de música de Discord con interfaz web con aspecto Spotify",
+					"en": "A Discord music bot with a Spotify-like web player."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/cordify/main/docs/images/web-player.svg",
+				"url": "https://github.com/borrageiros/cordify"
+			},
 			{
 				"name": "easy-cloudflare-ddns",
 				"description": {
@@ -74,60 +92,6 @@
 				},
 				"image": "https://raw.githubusercontent.com/borrageiros/easy-cloudflare-ddns/refs/heads/main/readme/screenshot.png",
 				"url": "https://github.com/borrageiros/easy-cloudflare-ddns"
-			},
-			{
-				"name": "cordify",
-				"description": {
-					"es": "Bot de música de Discord con interfaz web con aspecto Spotify",
-					"en": "A Discord music bot with a Spotify-like web player."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/cordify/refs/heads/main/static/logo.svg",
-				"url": "https://github.com/borrageiros/cordify"
-			},
-			{
-				"name": "DiscordAudioUI",
-				"description": {
-					"es": "Transmite audio desde un escritorio virtual Linux, accesible desde tu navegador, directamente a cualquier canal de voz de Discord",
-					"en": "Stream audio from a Linux virtual desktop, accessible from your browser, directly to any Discord voice channel "
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/DiscordAudioUI/refs/heads/master/screenshot.png",
-				"url": "https://github.com/borrageiros/DiscordAudioUI"
-			},
-			{
-				"name": "DockerTokenViewer",
-				"description": {
-					"es": "Alternativa al frontend de DockerHub, diseñada para permitir a los usuarios ver imágenes y sus respectivas etiquetas mediante un token de acceso",
-					"en": "Alternative to the DockerHub frontend, designed to allow users to view images and their respective tags by access token "
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/DockerTokenViewer/refs/heads/main/screenshot.gif",
-				"url": "https://github.com/borrageiros/DockerTokenViewer"
-			},
-			{
-				"name": "Draw",
-				"description": {
-					"es": "Una herramienta colaborativa en tiempo real para crear diagramas, esquemas y presentaciones interactivas. Ideal para planificar proyectos, visualizar estructuras y trabajar en equipo.",
-					"en": "A real-time collaborative tool for creating diagrams, flowcharts, and interactive presentations. Perfect for project planning, visualizing structures, and teamwork."
-				},
-				"image": "/data/images/projects/excalidraw.png",
-				"url": "https://github.com/borrageiros/draw"
-			},
-			{
-				"name": "mc-stats-webui",
-				"description": {
-					"es": "Mod de minecraft que levanta un servidor web para mostrar estadisticas de todos los jugadores de la partida y comprarlos.",
-					"en": "Minecraft mod that runs a web server to display and compare statistics for all players in the game."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/mc-stats-webui/main/screenshots/screenshot.png",
-				"url": "https://github.com/borrageiros/mc-stats-webui"
-			},
-			{
-				"name": "HeadBackpacks",
-				"description": {
-					"es": "Un plugin de mochilas personalizable para servidores de Minecraft usando cabezas de jugadores.",
-					"en": "A complete customizable backpack plugin for Minecraft servers using player heads."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/HeadBackpacks/refs/heads/main/README/logo.png",
-				"url": "https://github.com/borrageiros/HeadBackpacks"
 			},
 			{
 				"name": "CloudShot",
@@ -139,13 +103,40 @@
 				"url": "https://borrageiros.github.io/CloudShot/"
 			},
 			{
-				"name": "F4ST",
+				"name": "mc-stats-webui",
 				"description": {
-					"es": "Utilidad de Windows que permite forzar el cierre de aplicaciones usando atajos de teclado",
-					"en": "A Windows utility that allows you to forcefully terminate applications using keyboard shortcuts"
+					"es": "Mod de Minecraft que levanta un servidor web para mostrar y comparar las estadísticas de todos los jugadores de la partida.",
+					"en": "Minecraft mod that runs a web server to display and compare statistics for all players in the game."
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/F4ST/master/media/f4st.png",
-				"url": "https://borrageiros.github.io/F4ST/"
+				"image": "https://raw.githubusercontent.com/borrageiros/mc-stats-webui/main/screenshots/screenshot.png",
+				"url": "https://github.com/borrageiros/mc-stats-webui"
+			},
+			{
+				"name": "DockerTokenViewer",
+				"description": {
+					"es": "Alternativa al frontend de DockerHub, diseñada para permitir a los usuarios ver imágenes y sus respectivas etiquetas mediante un token de acceso",
+					"en": "Alternative to the DockerHub frontend, designed to allow users to view images and their respective tags by access token "
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/DockerTokenViewer/refs/heads/main/screenshot.gif",
+				"url": "https://github.com/borrageiros/DockerTokenViewer"
+			},
+			{
+				"name": "PrettyIndex",
+				"description": {
+					"es": "Plantilla limpia, moderna y adaptable para embellecer los listados de directorios predeterminados de servidores web (Index of /).",
+					"en": "A clean, modern, and responsive template to beautify default web server directory listings (Index of /)."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/PrettyIndex/refs/heads/main/docs/screenshots/preview-modal.png",
+				"url": "https://github.com/borrageiros/PrettyIndex"
+			},
+			{
+				"name": "Steam Deck Theme",
+				"description": {
+					"es": "Tema personalizado para SteamDeck/SteamBigPicture.",
+					"en": "Custom theme for Steam Deck/Steam Big Picture."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/steam-deck-theme/main/README/screenshot_1.png",
+				"url": "https://github.com/borrageiros/steam-deck-theme"
 			},
 			{
 				"name": "ShellDeck",
@@ -159,115 +150,20 @@
 			{
 				"name": "PortfoliOS",
 				"description": {
-					"es": "Esta página web",
-					"en": "This webpage"
+					"es": "Este portfolio: un escritorio en el navegador, con ventanas, apps y varios perfiles de visita.",
+					"en": "This portfolio: a desktop in your browser, with windows, apps and several visitor profiles."
 				},
 				"image": "https://raw.githubusercontent.com/borrageiros/PortfoliOS/main/readme/screenshot.png",
 				"url": "https://github.com/borrageiros/PortfoliOS"
 			},
 			{
-				"name": "PrettyIndex",
+				"name": "SaLOLnes",
 				"description": {
-					"es": "Plantilla limpia, moderna y adaptable para embellecer los listados de directorios predeterminados de servidores web (Index of /).",
-					"en": "A clean, modern, and responsive template to beautify default web server directory listings (Index of /)."
+					"es": "Torneo Provincial de League of Legends del Salnés – Página web full-stack con integraciones automáticas con redes sociales y la API oficial de League of Legends. La web ya no existe ni se mantiene.",
+					"en": "Salnés Provincial League of Legends Tournament – Full-stack website with automatic integrations with social media and the official League of Legends API. The website is no longer online or maintained."
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/PrettyIndex/refs/heads/main/docs/screenshots/preview-modal.png",
-				"url": "https://github.com/borrageiros/PrettyIndex"
-			},
-			{
-				"name": "ApaxyGallery",
-				"description": {
-					"es": "Tema de galería de estilo moderno y elegante para listados de directorios de Apache, transformando directorios de archivos estándar en una galería visualmente atractiva.",
-					"en": "A modern and elegant gallery-style theme for Apache directory listings, transforming standard file directories into a visually appealing image gallery. "
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/apaxy-gallery/main/.theme/screenshots/dark.png",
-				"url": "https://github.com/borrageiros/apaxy-gallery"
-			},
-			{
-				"name": "Dobble Card Game Generator",
-				"description": {
-					"es": "Es un script en Python que genera un conjunto de cartas del juego Dobble (Spot It!) a partir de un conjunto de imágenes proporcionado.",
-					"en": "A Python script that generates a set of Dobble (Spot It!) game cards from a provided set of images."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/dobble-game-generator/refs/heads/main/README/card_example.png",
-				"url": "https://github.com/borrageiros/apaxy-gallery"
-			},
-			{
-				"name": "Discord Who Joined",
-				"description": {
-					"es": "Un bot de discord que monitorea los canales de voz y notifica a los usuarios seleccionados con un mensaje privado cada vez que alguien se une o se mueve de canal. Es multi-servidor, admite preferencias por usuario, i18n y ofrece un modelo de permisos: usuarios normales y administradores.",
-					"en": "A Discord bot that monitors voice channels and notifies selected users with a private message whenever someone joins or moves channels. It supports multiple servers, per-user preferences, i18n, and offers a clear permission model: regular users and administrators."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/discord-who-joined/refs/heads/main/images/icon.png",
-				"url": "https://github.com/borrageiros/discord-who-joined"
-			},
-			{
-				"name": "AuthAPI",
-				"description": {
-					"es": "API básica para autenticación de usuarios, gestión y mantenimiento",
-					"en": "Basic API for User Authentication, Management, and Maintenance"
-				},
-				"image": "🔐",
-				"url": "https://github.com/borrageiros/auth-api"
-			},
-			{
-				"name": "webhook-git-script",
-				"description": {
-					"es": "Este proyecto proporciona un servidor webhook simple para ejecutar scripts automáticamente con cambios en repositorios Git.",
-					"en": "This project provides a simple webhook server to automatically execute scripts with changes in Git repositories."
-				},
-				"image": "/data/images/projects/git.png",
-				"url": "https://github.com/borrageiros/webhook-git-script"
-			},
-			{
-				"name": "DescriptionAboveBoard",
-				"description": {
-					"es": "Este proyecto es un plugin para el proyecto Kanboard. Muestra la descripción del proyecto encima del tablero de tareas y permite editar directamente desde allí.",
-					"en": "This project is a plugin for the Kanboard project. It displays the project's description above the task board and allows for editing directly from there."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/DescriptionAboveBoard/main/readme/screenshot.jpg",
-				"url": "https://github.com/borrageiros/DescriptionAboveBoard"
-			},
-			{
-				"name": "LegacyContext",
-				"description": {
-					"es": "Script PowerShell para cambiar entre el menú contextual clásico y el nuevo en Windows 11.",
-					"en": "PowerShell script that allows switching between the classic and new context menu in Windows 11."
-				},
-				"image": "/data/images/projects/legacycontext.png",
-				"url": "https://github.com/borrageiros/LegacyContext"
-			}
-		]
-	},
-	"personal": {
-		"title": { "es": "Proyectos personales", "en": "Personal projects" },
-		"projects": [
-			{
-				"name": "System Monitor API",
-				"description": {
-					"es": "Esta es una API REST muy simple desplegada para Docker que devuelve información básica de sistema.",
-					"en": "This is a very simple REST API deployed for Docker that returns basic system information."
-				},
-				"image": "/data/images/projects/sysmonitor.png",
-				"url": "https://github.com/borrageiros/sys-monitor-api"
-			},
-			{
-				"name": "Steam Deck Theme",
-				"description": {
-					"es": "Tema personalizado para SteamDeck/SteamBigPicture.",
-					"en": "Custom theme for Steam Deck/Steam Big Picture."
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/steam-deck-theme/main/README/screenshot_1.png",
-				"url": "https://github.com/borrageiros/steam-deck-theme"
-			},
-			{
-				"name": "Pokeguex",
-				"description": {
-					"es": "¿Cuál es este POKÉMON?",
-					"en": "Who is that Pokémon?"
-				},
-				"image": "https://raw.githubusercontent.com/borrageiros/Pokeguex/refs/heads/main/app/favicon.ico",
-				"url": "https://github.com/borrageiros/Pokeguex"
+				"image": "/data/images/projects/salolnes.png",
+				"url": "https://www.instagram.com/salolnes"
 			},
 			{
 				"name": "MecoLand",
@@ -279,13 +175,138 @@
 				"url": "https://cadenaser.com/emisora/2021/03/22/radio_pontevedra/1616429546_474920.html"
 			},
 			{
-				"name": "SaLOLnes",
+				"name": "haxball-server-tikitaka",
 				"description": {
-					"es": "Torneo Provincial de League of Legends del Salnés – Página web full-stack con integraciones automáticas con redes sociales y la API oficial de League of Legends.",
-					"en": "Salnés Provincial League of Legends Tournament – Full-stack website with automatic integrations with social media and the official League of Legends API."
+					"es": "Servidor de salas de HaxBall sin interfaz: equipos equilibrados automáticamente con cola, comandos de moderación, equipaciones personalizadas, resumen de cada partido e integración con Discord.",
+					"en": "Headless HaxBall room server: auto-balanced teams with a queue, moderation commands, custom kits, match summaries and Discord integration."
 				},
-				"image": "/data/images/projects/salolnes.png",
-				"url": "https://cadenaser.com/emisora/2021/03/22/radio_pontevedra/1616429546_474920.html"
+				"image": "⚽",
+				"url": "https://github.com/borrageiros/haxball-server-tikitaka"
+			},
+			{
+				"name": "Discord Who Joined",
+				"description": {
+					"es": "Un bot de discord que monitorea los canales de voz y notifica a los usuarios seleccionados con un mensaje privado cada vez que alguien se une o se mueve de canal. Es multi-servidor, admite preferencias por usuario, i18n y ofrece un modelo de permisos: usuarios normales y administradores.",
+					"en": "A Discord bot that monitors voice channels and notifies selected users with a private message whenever someone joins or moves channels. It supports multiple servers, per-user preferences, i18n, and offers a clear permission model: regular users and administrators."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/discord-who-joined/refs/heads/main/images/icon.png",
+				"url": "https://github.com/borrageiros/discord-who-joined"
+			},
+			{
+				"name": "DiscordAudioUI",
+				"description": {
+					"es": "Transmite audio desde un escritorio virtual Linux, accesible desde tu navegador, directamente a cualquier canal de voz de Discord",
+					"en": "Stream audio from a Linux virtual desktop, accessible from your browser, directly to any Discord voice channel "
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/DiscordAudioUI/refs/heads/master/screenshot.png",
+				"url": "https://github.com/borrageiros/DiscordAudioUI"
+			},
+			{
+				"name": "Draw",
+				"description": {
+					"es": "Una herramienta colaborativa en tiempo real para crear diagramas, esquemas y presentaciones interactivas. Ideal para planificar proyectos, visualizar estructuras y trabajar en equipo.",
+					"en": "A real-time collaborative tool for creating diagrams, flowcharts, and interactive presentations. Perfect for project planning, visualizing structures, and teamwork."
+				},
+				"image": "/data/images/projects/excalidraw.png",
+				"url": "https://github.com/borrageiros/draw"
+			},
+			{
+				"name": "HeadBackpacks",
+				"description": {
+					"es": "Un plugin de mochilas personalizable para servidores de Minecraft usando cabezas de jugadores.",
+					"en": "A complete customizable backpack plugin for Minecraft servers using player heads."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/HeadBackpacks/refs/heads/main/README/logo.png",
+				"url": "https://github.com/borrageiros/HeadBackpacks"
+			},
+			{
+				"name": "F4ST",
+				"description": {
+					"es": "Utilidad de Windows que permite forzar el cierre de aplicaciones usando atajos de teclado",
+					"en": "A Windows utility that allows you to forcefully terminate applications using keyboard shortcuts"
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/F4ST/master/media/f4st.png",
+				"url": "https://borrageiros.github.io/F4ST/"
+			}
+		]
+	},
+	"personal": {
+		"title": {
+			"es": "Mini proyectos",
+			"en": "Mini projects"
+		},
+		"projects": [
+			{
+				"name": "pokemon-type-chart-web",
+				"description": {
+					"es": "Tabla de tipos Pokémon interactiva: elige hasta dos tipos para tu Pokémon o el rival y mira sus debilidades y resistencias.",
+					"en": "Interactive Pokémon type chart: pick up to two types for your Pokémon or the rival and see their weaknesses and resistances."
+				},
+				"image": "/data/images/projects/pokemon-type-chart.jpg",
+				"url": "https://borrageiros.github.io/pokemon-type-chart-web/"
+			},
+			{
+				"name": "ApaxyGallery",
+				"description": {
+					"es": "Tema de galería de estilo moderno y elegante para listados de directorios de Apache, transformando directorios de archivos estándar en una galería visualmente atractiva.",
+					"en": "A modern and elegant gallery-style theme for Apache directory listings, transforming standard file directories into a visually appealing image gallery. "
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/apaxy-gallery/main/.theme/screenshots/dark.png",
+				"url": "https://github.com/borrageiros/apaxy-gallery"
+			},
+			{
+				"name": "LegacyContext",
+				"description": {
+					"es": "Script PowerShell para cambiar entre el menú contextual clásico y el nuevo en Windows 11.",
+					"en": "PowerShell script that allows switching between the classic and new context menu in Windows 11."
+				},
+				"image": "/data/images/projects/legacycontext.png",
+				"url": "https://github.com/borrageiros/LegacyContext"
+			},
+			{
+				"name": "Dobble Card Game Generator",
+				"description": {
+					"es": "Es un script en Python que genera un conjunto de cartas del juego Dobble (Spot It!) a partir de un conjunto de imágenes proporcionado.",
+					"en": "A Python script that generates a set of Dobble (Spot It!) game cards from a provided set of images."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/dobble-game-generator/refs/heads/main/README/card_example.png",
+				"url": "https://github.com/borrageiros/dobble-game-generator"
+			},
+			{
+				"name": "DescriptionAboveBoard",
+				"description": {
+					"es": "Este proyecto es un plugin para el proyecto Kanboard. Muestra la descripción del proyecto encima del tablero de tareas y permite editar directamente desde allí.",
+					"en": "This project is a plugin for the Kanboard project. It displays the project's description above the task board and allows for editing directly from there."
+				},
+				"image": "https://raw.githubusercontent.com/borrageiros/DescriptionAboveBoard/main/readme/screenshot.jpg",
+				"url": "https://github.com/borrageiros/DescriptionAboveBoard"
+			},
+			{
+				"name": "webhook-git-script",
+				"description": {
+					"es": "Este proyecto proporciona un servidor webhook simple para ejecutar scripts automáticamente con cambios en repositorios Git.",
+					"en": "This project provides a simple webhook server to automatically execute scripts with changes in Git repositories."
+				},
+				"image": "/data/images/projects/git.png",
+				"url": "https://github.com/borrageiros/webhook-git-script"
+			},
+			{
+				"name": "AuthAPI",
+				"description": {
+					"es": "API básica para autenticación de usuarios, gestión y mantenimiento",
+					"en": "Basic API for User Authentication, Management, and Maintenance"
+				},
+				"image": "🔐",
+				"url": "https://github.com/borrageiros/auth-api"
+			},
+			{
+				"name": "System Monitor API",
+				"description": {
+					"es": "Esta es una API REST muy simple desplegada para Docker que devuelve información básica de sistema.",
+					"en": "This is a very simple REST API deployed for Docker that returns basic system information."
+				},
+				"image": "/data/images/projects/sysmonitor.png",
+				"url": "https://github.com/borrageiros/sys-monitor-api"
 			},
 			{
 				"name": "Discord Countdown Channel Rename",
@@ -297,13 +318,13 @@
 				"url": "https://github.com/borrageiros/discord-countdown-channel"
 			},
 			{
-				"name": "Electron Svelte Express Boilerplate",
+				"name": "Pokeguex",
 				"description": {
-					"es": "Esta plantilla proporciona una base sólida para desarrollar aplicaciones de Windows utilizando una aplicación web full-stack desarrollada con HTML, CSS y JavaScript (front-end, back-end y base de datos local).",
-					"en": "This boilerplate provides a solid foundation for developing Windows applications using a full-stack web application developed with HTML, CSS, and JavaScript (front-end, back-end, and local database)."
+					"es": "¿Cuál es este POKÉMON?",
+					"en": "Who is that Pokémon?"
 				},
-				"image": "https://raw.githubusercontent.com/borrageiros/electron-svelte-express-boilerplate/main/screenshot.jpg",
-				"url": "https://github.com/borrageiros/electron-svelte-express-boilerplate"
+				"image": "https://raw.githubusercontent.com/borrageiros/Pokeguex/refs/heads/main/app/favicon.ico",
+				"url": "https://github.com/borrageiros/Pokeguex"
 			}
 		]
 	}

@@ -6,7 +6,7 @@
 			"url": "https://www.fernandowirtz.com/",
 			"what": {
 				"es": "Sistemas microinformáticos y redes",
-				"en": "Microcomputer Systems and Networks"
+				"en": "Technician in Microcomputer Systems and Networks"
 			},
 			"logo": "/data/images/career/ies_fernando_wirtz_suarez.png",
 			"from": "11/09/2018",
@@ -18,7 +18,7 @@
 			"url": "https://www.afundacion.org/es/centros/centro/sede_afundacion_a_coruna",
 			"what": {
 				"es": "Desarrollo de Aplicaciones Web",
-				"en": "Web Development Applications"
+				"en": "Higher Technician in Web Application Development"
 			},
 			"logo": "/data/images/career/afundacion.png",
 			"from": "11/09/2021",
@@ -29,11 +29,23 @@
 			"where": "NetexLearning",
 			"url": "https://www.netexlearning.com/",
 			"what": {
-				"es": "Beca - Desarrollador Full Stack en prácticas",
-				"en": "Scholarship - Full Stack Developer in practice"
+				"es": "Desarrollador Full Stack en prácticas",
+				"en": "Full Stack Developer Intern"
 			},
 			"logo": "/data/images/career/netexlearning.png",
 			"from": "01/03/2023",
+			"to": "01/06/2023"
+		},
+		{
+			"type": "work",
+			"where": "NetexLearning",
+			"url": "https://www.netexlearning.com/",
+			"what": {
+				"es": "Desarrollador Full Stack (beca)",
+				"en": "Full Stack Developer (scholarship)"
+			},
+			"logo": "/data/images/career/netexlearning.png",
+			"from": "01/07/2023",
 			"to": "01/01/2024"
 		},
 		{

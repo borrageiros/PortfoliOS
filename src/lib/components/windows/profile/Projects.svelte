@@ -5,11 +5,38 @@
 	export let projects: ProjectsData;
 
 	export let isMobileVersion = false;
+	export let isDesktopInMobileVersion = false;
+
+	// Card grid everywhere except the phone layout
+	$: useGrid = !isMobileVersion || isDesktopInMobileVersion;
 
 	type ProjectCategoryMapped = { key: string; title: string; items: Project[] };
 
+	// Images that look like screenshots fill the card; logos sit on a plate
+	let coverImages: Record<string, boolean> = {};
+
 	function isImageUrl(value: string): boolean {
 		return value.startsWith('/') || value.startsWith('http');
+	}
+
+	function handleImageLoad(event: Event, key: string) {
+		const img = event.currentTarget as HTMLImageElement;
+		if (!img.naturalWidth || !img.naturalHeight) return;
+		const ratio = img.naturalWidth / img.naturalHeight;
+		const looksLikeScreenshot = img.naturalWidth >= 480 && ratio >= 1.3 && ratio <= 2.1;
+		coverImages = { ...coverImages, [key]: looksLikeScreenshot };
+	}
+
+	function getHost(url: string): string {
+		try {
+			const { hostname, pathname } = new URL(url);
+			const host = hostname.replace(/^www\./, '');
+			if (host === 'github.com') return 'GitHub';
+			if (host.endsWith('.github.io')) return pathname.replace(/\/$/, '').split('/')[1] || host;
+			return host;
+		} catch {
+			return '';
+		}
 	}
 
 	// Helper to get project categories dynamically
@@ -22,46 +49,87 @@
 	};
 </script>
 
-<div class="projects-section" class:mobile={isMobileVersion}>
-	<h2 class:mobile={isMobileVersion}>
+<div class="projects-section" class:mobile={isMobileVersion && !useGrid} class:grid={useGrid}>
+	<h2>
 		<Icon name="profile_projects" size="22" />
 		<span>{$t('profile.projects')}</span>
 	</h2>
 
-	<div class="projects-container" class:mobile={isMobileVersion}>
+	{#if useGrid}
 		{#each getProjectCategories(projects) as category, i (i)}
 			{#if category.items && category.items.length > 0}
-				<h2 class="project-category-title" class:mobile={isMobileVersion}>
-					{category.title}
-				</h2>
-				<div class="projects-list" class:mobile={isMobileVersion}>
-					{#each category.items as project, j (j)}
-						<a
-							href={project.url}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="project-card-link"
-							class:mobile={isMobileVersion}
-						>
-							<div class="project-card" class:mobile={isMobileVersion}>
-								<div class="project-image" class:mobile={isMobileVersion}>
+				<section class="category">
+					<h3 class="category-title">
+						{category.title}
+						<span class="category-count">{category.items.length}</span>
+					</h3>
+					<div class="cards">
+						{#each category.items as project, j (j)}
+							{@const key = `${category.key}-${j}`}
+							<a href={project.url} target="_blank" rel="noopener noreferrer" class="card">
+								<div class="card-media" class:cover={coverImages[key]}>
 									{#if project.image && isImageUrl(project.image)}
-										<img src={project.image} alt={project.name} class:mobile={isMobileVersion} />
+										<img
+											src={project.image}
+											alt={project.name}
+											loading="lazy"
+											on:load={(e) => handleImageLoad(e, key)}
+										/>
 									{:else if project.image}
-										<span class="project-emoji">{project.image}</span>
+										<span class="card-emoji">{project.image}</span>
 									{/if}
 								</div>
-								<div class="project-details" class:mobile={isMobileVersion}>
-									<h3 class:mobile={isMobileVersion}>{project.name}</h3>
-									<p class:mobile={isMobileVersion}>{project.description}</p>
+								<div class="card-body">
+									<h4>{project.name}</h4>
+									<p title={project.description}>{project.description}</p>
+									{#if getHost(project.url)}
+										<span class="card-host">
+											{getHost(project.url)}
+											<span class="card-arrow" aria-hidden="true">↗</span>
+										</span>
+									{/if}
 								</div>
-							</div>
-						</a>
-					{/each}
-				</div>
+							</a>
+						{/each}
+					</div>
+				</section>
 			{/if}
 		{/each}
-	</div>
+	{:else}
+		<div class="projects-container mobile">
+			{#each getProjectCategories(projects) as category, i (i)}
+				{#if category.items && category.items.length > 0}
+					<h2 class="project-category-title mobile">
+						{category.title}
+					</h2>
+					<div class="projects-list mobile">
+						{#each category.items as project, j (j)}
+							<a
+								href={project.url}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="project-card-link mobile"
+							>
+								<div class="project-card mobile">
+									<div class="project-image mobile">
+										{#if project.image && isImageUrl(project.image)}
+											<img src={project.image} alt={project.name} class="mobile" />
+										{:else if project.image}
+											<span class="project-emoji">{project.image}</span>
+										{/if}
+									</div>
+									<div class="project-details mobile">
+										<h3 class="mobile">{project.name}</h3>
+										<p class="mobile">{project.description}</p>
+									</div>
+								</div>
+							</a>
+						{/each}
+					</div>
+				{/if}
+			{/each}
+		</div>
+	{/if}
 </div>
 
 <style>
@@ -69,10 +137,9 @@
 		display: flex;
 		flex-direction: column;
 		gap: 25px;
-		padding: 0 10px;
 	}
 
-	.projects-section h2 {
+	.projects-section > h2 {
 		color: var(--win-accent);
 		margin: 0;
 		font-size: 22px;
@@ -81,120 +148,158 @@
 		gap: 8px;
 	}
 
-	.projects-container {
+	/* Card grid (Windows and basic version on desktop) */
+	.projects-section.grid {
+		gap: 40px;
+		padding-bottom: 40px;
+	}
+
+	.category {
 		display: flex;
 		flex-direction: column;
-		gap: 20px;
+		gap: 18px;
 	}
 
-	.projects-list {
+	/* Same section heading as Certifications */
+	.category-title {
 		display: flex;
-		flex-direction: column;
-		gap: 15px;
-		margin-bottom: 100px;
+		align-items: center;
+		gap: 10px;
+		margin: 0;
+		padding-bottom: 8px;
+		border-bottom: 1px solid var(--taskbar-active);
+		font-size: 18px;
+		font-weight: 600;
+		color: var(--win-accent);
 	}
 
-	.project-card-link {
-		text-decoration: none;
-		color: inherit;
-		cursor: pointer;
-		display: block;
-	}
-
-	.project-card {
+	.category-count {
+		font-size: 0.75rem;
+		font-weight: 600;
+		color: var(--text-secondary);
 		background-color: var(--window-header);
-		border-radius: 8px;
-		overflow: hidden;
-		box-shadow: var(--shadow-light);
-		transition:
-			transform 0.2s,
-			box-shadow 0.2s;
+		border-radius: 999px;
+		padding: 2px 8px;
+	}
+
+	.cards {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+		gap: 16px;
+	}
+
+	.card {
 		display: flex;
-		border-left: 4px solid transparent;
-	}
-
-	.project-card:hover {
-		transform: translateX(5px);
-		box-shadow: var(--shadow-medium);
-		border-left: 4px solid var(--win-accent);
-	}
-
-	.project-image {
-		width: 220px;
-		min-width: 220px;
-		height: 140px;
+		flex-direction: column;
+		background-color: var(--window-header);
+		border: 1px solid var(--border-light);
+		border-radius: 10px;
 		overflow: hidden;
+		color: inherit;
+		text-decoration: none;
+		transition:
+			transform 0.2s ease,
+			border-color 0.2s ease,
+			box-shadow 0.2s ease;
+	}
+
+	.card:hover,
+	.card:focus-visible {
+		transform: translateY(-3px);
+		border-color: var(--win-accent);
+		box-shadow: var(--shadow-medium);
+		outline: none;
+	}
+
+	.card-media {
+		aspect-ratio: 16 / 10;
 		display: flex;
 		align-items: center;
 		justify-content: center;
+		padding: 22px;
+		background-color: #f2f2f2;
+		overflow: hidden;
 	}
 
-	.project-image img {
-		width: auto;
-		height: auto;
-		max-width: 90%;
-		max-height: 90%;
+	.card-media img {
+		max-width: 100%;
+		max-height: 100%;
 		object-fit: contain;
 		transition: transform 0.3s ease;
 	}
 
-	.project-card:hover .project-image img {
-		transform: scale(1.05);
+	.card-media.cover {
+		padding: 0;
+		background-color: var(--window-bg);
+	}
+
+	.card-media.cover img {
+		width: 100%;
+		height: 100%;
+		max-width: none;
+		max-height: none;
+		object-fit: cover;
+		object-position: top center;
+	}
+
+	.card:hover .card-media img {
+		transform: scale(1.04);
+	}
+
+	.card-emoji {
+		font-size: 56px;
+		line-height: 1;
+	}
+
+	.card-body {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+		padding: 14px 16px 16px;
+		border-top: 1px solid var(--border-light);
+	}
+
+	.card-body h4 {
+		margin: 0;
+		font-size: 1rem;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+
+	.card:hover .card-body h4 {
+		color: var(--win-accent);
+	}
+
+	.card-body p {
+		margin: 0;
+		font-size: 0.85rem;
+		line-height: 1.5;
+		color: var(--text-secondary);
+		display: -webkit-box;
+		-webkit-line-clamp: 3;
+		line-clamp: 3;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	.card-host {
+		margin-top: auto;
+		padding-top: 8px;
+		font-size: 0.75rem;
+		color: var(--text-secondary);
+		display: flex;
+		align-items: center;
+		gap: 4px;
+	}
+
+	.card:hover .card-arrow {
+		color: var(--win-accent);
 	}
 
 	.project-emoji {
 		font-size: 72px;
 		line-height: 1;
-		transition: transform 0.3s ease;
-	}
-
-	.project-card:hover .project-emoji {
-		transform: scale(1.05);
-	}
-
-	.project-details {
-		padding: 15px 20px;
-		flex: 1;
-		display: flex;
-		flex-direction: column;
-	}
-
-	.project-details h3 {
-		margin: 0 0 10px 0;
-		font-size: 18px;
-		color: var(--win-accent);
-	}
-
-	.project-details p {
-		margin: 0;
-		font-size: 14px;
-		line-height: 1.5;
-		color: var(--text-primary);
-	}
-
-	.project-category-title {
-		color: var(--text-secondary);
-		font-size: 18px;
-		margin: 25px 0 15px 0;
-		padding-bottom: 8px;
-		border-bottom: 1px solid var(--taskbar-active);
-	}
-
-	@media (max-width: 700px) {
-		.project-card {
-			flex-direction: column;
-		}
-
-		.project-image {
-			width: 100%;
-			height: 180px;
-		}
-
-		.project-card:hover {
-			transform: translateY(-5px);
-			border-left: none;
-			border-top: 4px solid var(--win-accent);
-		}
 	}
 
 	/* Phone version styles */

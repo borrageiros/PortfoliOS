@@ -6,23 +6,44 @@
 	import VersionSwitchButton from '$lib/components/VersionSwitchButton.svelte';
 	import { t } from '$lib/i18n/i18n';
 
+	// Short boot animation; any click or key skips it
+	const BOOT_DURATION_MS = 1200;
 	let bootTimeout: ReturnType<typeof setTimeout> | undefined;
+	let finished = false;
+
+	function finishBoot() {
+		if (finished) return;
+		finished = true;
+		if (bootTimeout) clearTimeout(bootTimeout);
+		if (!isMobile()) {
+			goto('/login');
+		}
+	}
+
+	function handleSkip(event: Event) {
+		// Let the "simple version" button do its own navigation
+		const target = event.target as HTMLElement | null;
+		if (target?.closest('a, button')) return;
+		finishBoot();
+	}
 
 	onMount(() => {
 		if (isMobile()) {
 			goto('/basic');
 			return;
 		}
-		bootTimeout = setTimeout(() => {
-			if (!isMobile()) {
-				goto('/login');
-			}
-		}, 3000);
+		bootTimeout = setTimeout(finishBoot, BOOT_DURATION_MS);
+		window.addEventListener('pointerdown', handleSkip);
+		window.addEventListener('keydown', handleSkip);
 	});
 
 	onDestroy(() => {
 		if (bootTimeout) {
 			clearTimeout(bootTimeout);
+		}
+		if (typeof window !== 'undefined') {
+			window.removeEventListener('pointerdown', handleSkip);
+			window.removeEventListener('keydown', handleSkip);
 		}
 	});
 </script>

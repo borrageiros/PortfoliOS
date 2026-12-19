@@ -124,6 +124,7 @@
 	</div>
 
 	<div class="content-area">
+		<div class="content-inner">
 		{#if activeMenu === 'information' && information}
 			<Information {information} />
 		{:else if activeMenu === 'about' && about}
@@ -151,6 +152,7 @@
 				<span>{$t('profile.loading')}</span>
 			</div>
 		{/if}
+		</div>
 	</div>
 </div>
 
@@ -251,6 +253,13 @@
 
 	.content-area::-webkit-scrollbar-thumb:hover {
 		background-color: var(--win-accent);
+	}
+
+	/* Centered, readable column when the window is wide */
+	.content-inner {
+		max-width: 1120px;
+		margin: 0 auto;
+		min-height: 100%;
 	}
 
 	/* Loading state */

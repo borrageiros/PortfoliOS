@@ -26,9 +26,10 @@
 		loading = true;
 		selectedUser = userId;
 
+		// Brief welcome screen before opening the desktop
 		setTimeout(() => {
 			goto(`/desktop/?session=${userId}`);
-		}, 2000);
+		}, 700);
 	}
 
 	function handleKeydown(event: KeyboardEvent) {

@@ -289,7 +289,7 @@
 	</div>
 
 	<div class="main-content">
-		<header class="profile-header">
+		<header class="profile-header" class:hidden={isDesktop}>
 			{#if !isDesktop}
 				<button class="menu-button" on:click={toggleMenu} aria-label="Menu">
 					<Icon name="menu" size="24" />
@@ -299,6 +299,7 @@
 		</header>
 
 		<div class="content-area">
+			<div class="content-inner">
 			{#if activeMenu === 'information' && information}
 				<Information {information} isMobileVersion={true} />
 			{:else if activeMenu === 'about' && about}
@@ -306,7 +307,7 @@
 			{:else if activeMenu === 'career' && career}
 				<Career {career} isMobileVersion={true} isDesktopInMobileVersion={isDesktop} />
 			{:else if activeMenu === 'projects' && projects}
-				<Projects {projects} isMobileVersion={true} />
+				<Projects {projects} isMobileVersion={true} isDesktopInMobileVersion={isDesktop} />
 			{:else if activeMenu === 'languages' && languages}
 				<Languages {languages} />
 			{:else if activeMenu === 'skills' && skills}
@@ -318,7 +319,7 @@
 			{:else if activeMenu === 'contact' && contact}
 				<Contact {contact} />
 			{:else if activeMenu === 'reviews' && reviews}
-				<Reviews {reviews} isMobileVersion={true} />
+				<Reviews {reviews} isMobileVersion={!isDesktop} />
 			{:else if activeMenu === 'complementary' && complementary}
 				<Complementary {complementary} />
 			{:else}
@@ -326,6 +327,7 @@
 					<span>{$t('profile.loading')}</span>
 				</div>
 			{/if}
+			</div>
 		</div>
 	</div>
 
@@ -726,6 +728,20 @@
 		flex-shrink: 0;
 		transition: none;
 		box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+	}
+
+	.profile-header.hidden {
+		display: none;
+	}
+
+	/* Basic version on desktop: centered, readable column */
+	.mobile-profile.desktop .content-area {
+		padding: 40px 48px 80px;
+	}
+
+	.mobile-profile.desktop .content-inner {
+		max-width: 1120px;
+		margin: 0 auto;
 	}
 
 	.mobile-profile.desktop .menu-header {

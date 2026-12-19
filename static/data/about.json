@@ -4,28 +4,26 @@
 		"en": "About me"
 	},
 	"description": {
-		"es": "Soy una persona altamente motivada y con una profunda pasión por la informática.\nCuento con experiencia en varios lenguajes de programación, entre ellos TypeScript, JavaScript, Python, Bash y SQL.\nAdemás, poseo sólidos conocimientos en HTML y CSS, y he desarrollado pequeños proyectos utilizando C# y PHP.\nTrabajo habitualmente con frameworks y tecnologías modernas como React, Svelte, NestJS, Next.js, Express, Node.js y Vite.\n\nCuento con experiencia en desarrollo tanto frontend como backend, siendo este último mi favorito.\nHe trabajado con bases de datos relacionales (MySQL, PostgreSQL, SQLite) y no relacionales (MongoDB, Redis, Firebase, Cassandra).\nTambién me desenvuelvo con soltura en tareas de automatización y scripting, utilizando Bash, Python y herramientas CLI para optimizar flujos de trabajo y despliegues.",
-		"en": "I am a highly motivated person with a deep passion for computer science.\nI have experience with various programming languages, including TypeScript, JavaScript, Python, Bash, and SQL.\nIn addition, I possess strong knowledge of HTML and CSS, and I've developed small projects using C# and PHP.\nI regularly work with modern frameworks and technologies such as React, Svelte, NestJS, Next.js, Express, Node.js, and Vite.\n\nI have experience in both frontend and backend development, with a particular preference for the latter.\nI've worked with relational databases (MySQL, PostgreSQL, SQLite) and non-relational databases (MongoDB, Redis, Firebase, Cassandra).\nI'm also proficient in automation and scripting tasks, using Bash, Python, and CLI tools to optimize workflows and deployments."
+		"es": "Soy desarrollador full stack de O Grove (Galicia). Desde 2023 trabajo creando productos web para empresas del sector educativo y editorial, primero en NetexLearning y ahora en Sarela Editorial.\n\nMe gusta construir cosas que resuelven problemas reales, tanto en el trabajo como fuera de él. Muchos de mis proyectos personales empezaron como algo que necesitaba yo mismo y acabaron siendo herramientas que uso a diario.",
+		"en": "I'm a full stack developer from O Grove, Galicia (Spain). Since 2023 I've been building web products for companies in education and publishing, first at NetexLearning and now at Sarela Editorial.\n\nI like building things that solve real problems, at work and outside it. Many of my personal projects started as something I needed myself and ended up as tools I use every day."
 	},
 	"description2": {
-		"es": "En el ámbito de infraestructura y DevOps, tengo conocimientos en Docker, Git, GitHub Actions, CI/CD, Nginx, Apache y administración avanzada de servidores, especialmente en entornos Linux.\nAdemás de mi enfoque profesional en la programación, también me interesan el networking, el hardware y la ciberseguridad, áreas que estudio por iniciativa propia.\n\nActualmente trabajo como desarrollador full stack.\nMás allá del trabajo, la informática es también mi principal hobby.\nDedico gran parte de mi tiempo libre a desarrollar proyectos personales, explorar nuevas tecnologías y buscar soluciones creativas a problemas reales.\n\nConfío en mis habilidades técnicas, en mi capacidad para aprender con rapidez y adaptarme a nuevos entornos, así como en mi determinación para afrontar desafíos.\nMe considero una persona resolutiva, curiosa y comprometida, siempre orientada a aportar valor real a cualquier equipo o proyecto.",
-		"en": "In the field of infrastructure and DevOps, I have knowledge of Docker, Git, GitHub Actions, CI/CD, Nginx, Apache, and advanced server administration, particularly in Linux environments.\nBesides my professional focus on programming, I'm also interested in networking, hardware, and cybersecurity—areas I study on my own initiative.\n\nI currently work as a full-stack developer.\nBeyond my job, computing is also my main hobby.\nI dedicate a large part of my free time to developing personal projects, exploring new technologies, and seeking creative solutions to real-world problems.\n\nI trust in my technical skills, my ability to learn quickly and adapt to new environments, and my determination to take on challenges.\nI consider myself a resourceful, curious, and committed individual, always focused on bringing real value to any team or project."
+		"es": "Disfruto especialmente el backend y todo lo que tiene que ver con automatizar, desplegar y mantener sistemas. Me apasiona el self-hosting: montar y cuidar mis propios servicios en lugar de depender de terceros, y aprender por el camino cómo funciona todo por dentro. También me interesan el networking, el hardware y la ciberseguridad, que estudio por mi cuenta.\n\nAprendo rápido, me gusta entender los problemas hasta el fondo y prefiero entregar algo que funcione bien a algo que solo luzca bien.",
+		"en": "I especially enjoy the backend and everything around automating, deploying and running systems. I'm passionate about self-hosting: running and looking after my own services instead of relying on third parties, and learning how everything works under the hood along the way. I'm also interested in networking, hardware and cybersecurity, which I study on my own.\n\nI learn fast, like getting to the bottom of problems, and would rather ship something that works well than something that only looks good."
 	},
 	"interests": {
 		"es": [
-			"Desarrollo Full Stack con enfoque en backend",
+			"Desarrollo full stack, con foco en backend",
 			"Automatización y DevOps",
-			"Interfaces web modernas",
-			"Integración con nuevas tecnologías y herramientas",
-			"Crecimiento personal, profesional y técnico",
+			"Self-hosting",
+			"Networking, hardware y ciberseguridad",
 			"Proyectos personales y aprendizaje continuo"
 		],
 		"en": [
-			"Development of Full Stack with a focus on backend",
+			"Full stack development, with a focus on backend",
 			"Automation and DevOps",
-			"Modern web interfaces",
-			"Integration with new technologies and tools",
-			"Personal growth, professional and technical",
+			"Self-hosting",
+			"Networking, hardware and cybersecurity",
 			"Personal projects and continuous learning"
 		]
 	},
